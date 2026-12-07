@@ -38,6 +38,9 @@ PRODUCT_PACKAGES += \
     init.a33x.rc \
     init.a33x.unify.rc
 
+# Installer
+TARGET_ANDROID_INFO_EXTRA_FILE := device/samsung/a33x/configs/installer/android-info-extra.txt
+
 # Nfc
 PRODUCT_PACKAGES += android.hardware.nfc@1.2-service.samsung
 

@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+require firmware.SM-A336B=A336BXXSEFYH2
+require firmware.SM-A336E=A336EDXSEFYH2
+require firmware.SM-A336M=A336MUBSEFYH2
+require firmware.SM-A336N=A336NKSSBFYH1
