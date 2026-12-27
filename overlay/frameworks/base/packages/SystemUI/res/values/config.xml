@@ -15,9 +15,8 @@
 -->
 
 <resources>
-    <!-- Color of the UDFPS pressed view -->
-    <!-- previous: #00ff50 -->	
-    <color name="config_udfpsColor">#ffffff</color>
+    <!-- Color of the UDFPS pressed view, the one the sensor is calibrated for (rb node) -->
+    <color name="config_udfpsColor">#e1e1e1</color>
     <bool name="config_udfpsFrameworkDimming" translatable="false">true</bool>
     <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
         <item>0,237</item>
